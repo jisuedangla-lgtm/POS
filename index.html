@@ -2048,8 +2048,8 @@
         // BASE DE DATOS EN LA NUBE (Supabase) + LOGIN POR CAJERO
         // Pega aquí los datos de tu proyecto. Si quedan vacíos, el POS funciona solo en este dispositivo.
         // ==========================================
-        const SUPABASE_URL = '';
-        const SUPABASE_ANON_KEY = '';
+        const SUPABASE_URL = 'https://vudboxfkihlhefmlxtmv.supabase.co/';
+        const SUPABASE_ANON_KEY = 'eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJpc3MiOiJzdXBhYmFzZSIsInJlZiI6InZ1ZGJveGZraWhsaGVmbWx4dG12Iiwicm9sZSI6ImFub24iLCJpYXQiOjE3OTczNDAxNjMsImV4cCI6MjExMjkxNjE2M30.T7nBUC1sucxu7JC-17iDvMbJPcNLwuTGgBGUqb55phU';
         const CLOUD = !!(SUPABASE_URL && SUPABASE_ANON_KEY);
         const COLS = { products: 'pos_products', clients: 'pos_clients', sales: 'pos_sales', movements: 'pos_movements' };
         const NEWEST_FIRST = { sales: true, movements: true };
